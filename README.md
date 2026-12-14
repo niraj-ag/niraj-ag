@@ -97,12 +97,22 @@ I enjoy taking ideas from concept to implementation, exploring emerging technolo
 
 ---
 
-### 📊 GitHub Analytics
+
+<h2 align="left">📊 GitHub Analytics</h2>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=futurex7&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=futurex7&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=niraj-ag&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=niraj-ag&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=niraj-ag&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <i>Still debugging my way to greatness. 🚀</i>
+</p>
+
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=futurex7&theme=tokyonight&hide_border=true" />
