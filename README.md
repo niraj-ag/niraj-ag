@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/futurex7">
-    <img src="https://komarev.com/ghpvc/?username=futurex7&label=Profile%20Views&color=6366f1&style=flat-square" alt="Profile views" />
+  <a href="https://github.com/niraj-ag">
+    <img src="https://komarev.com/ghpvc/?username=niraj-ag&label=Profile%20Views&color=6366f1&style=flat-square" alt="Profile views" />
   </a>
 </p>
 
@@ -78,7 +78,7 @@ I enjoy taking ideas from concept to implementation, exploring emerging technolo
 ### 🌐 Connect With Me
 
 <p align="left">
-  <a href="https://github.com/futurex7">
+  <a href="https://github.com/niraj-ag">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/niraj-ag/">
@@ -97,8 +97,7 @@ I enjoy taking ideas from concept to implementation, exploring emerging technolo
 
 ---
 
-
-<h2 align="left">📊 GitHub Analytics</h2>
+### 📊 GitHub Analytics
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=niraj-ag&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
@@ -107,15 +106,6 @@ I enjoy taking ideas from concept to implementation, exploring emerging technolo
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=niraj-ag&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <i>Still debugging my way to greatness. 🚀</i>
-</p>
-
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=futurex7&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
