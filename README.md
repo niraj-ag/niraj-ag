@@ -1,9 +1,6 @@
+<h1 align="center">Hey, I'm Niraj Kumar Agarwal 👋</h1>
 
-<p align="center">
-  # Hey, I'm Niraj Kumar Agarwal 👋
-
-### Software Engineer · Full-Stack Developer · AI Application Builder
-</p>
+<h3 align="center">Software Engineer · Full-Stack Developer · AI Application Builder</h3>
 
 <p align="center">
   <img src="train pixel.gif" width="600" alt="Pixel train animation" />
